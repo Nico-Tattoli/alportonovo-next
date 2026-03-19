@@ -1,0 +1,15 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d9e5dd"/>
+      <stop offset="1" stop-color="#52756a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1200" rx="48" fill="url(#bg)"/>
+  <circle cx="1260" cy="280" r="120" fill="rgba(255,255,255,0.22)"/>
+  <path d="M0 880C220 760 320 980 520 900C700 828 840 690 1080 766C1258 824 1368 970 1600 862V1200H0V880Z" fill="rgba(255,255,255,0.16)"/>
+  <path d="M0 960C250 900 370 1040 590 980C780 928 928 820 1180 896C1342 944 1442 1038 1600 1010V1200H0V960Z" fill="rgba(255,255,255,0.1)"/>
+  <rect x="120" y="100" width="500" height="68" rx="20" fill="rgba(255,255,255,0.16)"/>
+  <text x="120" y="610" font-family="Georgia, serif" font-size="92" fill="white">Terrazza</text>
+  <text x="122" y="690" font-family="Arial, sans-serif" font-size="34" letter-spacing="6" fill="rgba(255,255,255,0.75)">AL PORTO NOVO</text>
+</svg>
